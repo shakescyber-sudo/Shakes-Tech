@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09264a">
+<title>Shakes Tech Comms | Remote Cyber Services</title>
+<style>
+:root{--navy:#09264a;--blue:#1265c7;--cyan:#19b6c9;--ink:#172338;--muted:#637187;--bg:#f3f7fc;--line:#dce5f0}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+header{background:linear-gradient(120deg,#071d3b,#104e91);color:white;padding:17px 18px}
+.wrap{max-width:1050px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:20px;font-weight:800;letter-spacing:.2px}.brand small{display:block;font-size:11px;font-weight:500;color:#c9e8ff;letter-spacing:1.4px}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:14px}
+.hero{padding:55px 20px;background:linear-gradient(120deg,#09264a,#1265c7);color:white}
+.hero h1{font-size:clamp(30px,6vw,48px);line-height:1.1;margin:0 0 15px;max-width:700px}
+.hero p{max-width:650px;color:#e2efff;font-size:17px}
+.btn{display:inline-block;background:var(--cyan);color:#06243f;padding:12px 18px;border-radius:9px;text-decoration:none;font-weight:700;border:0;cursor:pointer}
+.btn.secondary{background:white;color:var(--navy);margin-left:7px}
+main{padding:28px 18px 55px}.section-title{margin:10px 0 5px;font-size:25px}.sub{color:var(--muted);margin:0 0 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:white;border:1px solid var(--line);border-radius:14px;padding:19px;box-shadow:0 4px 15px #0a2d5010}
+.card .ico{font-size:27px}.card h3{margin:8px 0 5px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}
+.notice{background:#fff8e8;border:1px solid #f2d99a;color:#62490d;padding:13px 15px;border-radius:10px;font-size:13px;margin:20px 0}
+.formbox{background:white;border:1px solid var(--line);border-radius:15px;padding:20px;max-width:720px}
+label{display:block;font-size:13px;font-weight:700;margin:13px 0 5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #cbd6e3;border-radius:8px;font:inherit;background:#fff}
+textarea{min-height:95px;resize:vertical}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+footer{background:#071d3b;color:#d8e6f7;padding:25px 18px;font-size:13px}
+footer strong{color:white}.pill{display:inline-block;border:1px solid #b9d8f5;border-radius:30px;padding:5px 10px;font-size:12px;color:#e6f4ff;margin-bottom:15px}
+@media(max-width:600px){.top{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{padding:42px 18px}.grid2{grid-template-columns:1fr}.btn.secondary{margin:8px 0 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="brand">SHAKES TECH COMMS<small>REMOTE CYBER SERVICES</small></div>
+  <nav><a href="#services">Services</a><a href="#request">Request a service</a><a href="#contact">Contact</a></nav>
+</div></header>
+<section class="hero"><div class="wrap">
+  <span class="pill">YOUR DIGITAL SERVICES PARTNER</span>
+  <h1>Online services made simple.</h1>
+  <p>Get convenient assistance with applications, registrations, document preparation and other cyber services from Shakes Tech Comms.</p>
+  <a class="btn" href="#request">Request a service</a>
+  <a class="btn secondary" href="#services">Explore services</a>
+</div></section>
+<main class="wrap">
+  <section id="services">
+    <h2 class="section-title">Our services</h2>
+    <p class="sub">Choose a service and submit your request online.</p>
+    <div class="cards">
+      <article class="card"><div class="ico">🧾</div><h3>KRA Services</h3><p>Assistance with tax-related online services and applications.</p></article>
+      <article class="card"><div class="ico">🏛️</div><h3>eCitizen Services</h3><p>Guidance with government portal applications and services.</p></article>
+      <article class="card"><div class="ico">🎓</div><h3>HELB & KUCCPS</h3><p>Application assistance and education portal support.</p></article>
+      <article class="card"><div class="ico">🏢</div><h3>Business Services</h3><p>Business registration assistance and related online services.</p></article>
+      <article class="card"><div class="ico">📄</div><h3>Document Services</h3><p>Typing, formatting, printing and document preparation.</p></article>
+      <article class="card"><div class="ico">💻</div><h3>Other Cyber Services</h3><p>Ask us about additional digital and online services.</p></article>
+    </div>
+  </section>
+  <div class="notice"><strong>Important:</strong> This is the initial website preview. Online submission, secure document storage, request tracking and live M-Pesa STK Push will only work after the secure server and payment integration are configured. Do not upload identity documents or passwords to this preview.</div>
+  <section id="request">
+    <h2 class="section-title">Request a service</h2>
+    <p class="sub">Enter your details. This preview will prepare a message for you to send to the business.</p>
+    <form class="formbox" id="requestForm">
+      <div class="grid2">
+        <div><label for="name">Full name</label><input id="name" required placeholder="Your full name"></div>
+        <div><label for="phone">Phone number</label><input id="phone" required type="tel" placeholder="07XXXXXXXX"></div>
+      </div>
+      <label for="service">Select service</label>
+      <select id="service" required><option value="">Choose a service</option><option>KRA services</option><option>eCitizen services</option><option>HELB assistance</option><option>KUCCPS assistance</option><option>Business registration</option><option>Typing and document services</option><option>Other cyber service</option></select>
+      <label for="details">Describe what you need</label>
+      <textarea id="details" placeholder="Briefly describe your request"></textarea>
+      <button class="btn" type="submit">Prepare request message</button>
+      <p id="result" aria-live="polite" style="font-size:13px;color:#52647a"></p>
+    </form>
+  </section>
+  <section id="contact" style="margin-top:30px">
+    <h2 class="section-title">Contact Shakes Tech Comms</h2>
+    <p class="sub">For assistance with your online service request, contact the business through its confirmed official contact channels.</p>
+    <div class="card"><strong>Shakes Tech Comms</strong><p>Remote Cyber & Online Services<br>Kenya</p></div>
+  </section>
+</main>
+<footer><div class="wrap"><strong>SHAKES TECH COMMS</strong><br>Remote Cyber Services · Kenya<br><span>© <span id="year"></span> Shakes Tech Comms. All rights reserved.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('requestForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('name').value.trim(), phone=document.getElementById('phone').value.trim(), service=document.getElementById('service').value, details=document.getElementById('details').value.trim();
+ const message=`Hello Shakes Tech Comms. I would like to request a service.\nName: ${name}\nPhone: ${phone}\nService: ${service}\nDetails: ${details||'Not provided'}`;
+ const result=document.getElementById('result');
+ if(navigator.share){navigator.share({title:'Service request',text:message}).catch(()=>{result.textContent=message;});}
+ else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(message).then(()=>result.textContent='Request message copied. You can paste it into WhatsApp.').catch(()=>result.textContent=message);}
+ else {result.textContent=message;}
+});
+</script>
+</body></html>
